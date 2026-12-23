@@ -1,0 +1,107 @@
+/* Кольори сайту. Пари перевірено утилітою contrast-checker */
+:root {
+  --text: #2b1d14;
+  --background: #fff8ef;
+  --accent: #9a3412;
+  --card: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 18px/1.6 Georgia, serif;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--text);
+  outline-offset: 4px;
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 24px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header nav {
+  display: flex;
+  gap: 24px;
+}
+
+.logo {
+  color: var(--text);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hero,
+.section {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.hero {
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+
+h1 {
+  max-width: 12ch;
+  margin: 0;
+  font-size: clamp(40px, 9vw, 88px);
+  line-height: 1.05;
+}
+
+.hero p {
+  max-width: 36ch;
+  font-size: 22px;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 24px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--card);
+  text-decoration: none;
+}
+
+.menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu li {
+  padding: 24px;
+  border-radius: 6px;
+  background: var(--card);
+}
+
+.menu h3 {
+  margin: 0;
+}
+
+.footer {
+  padding: 32px 24px;
+  background: var(--text);
+  color: var(--background);
+  text-align: center;
+}
