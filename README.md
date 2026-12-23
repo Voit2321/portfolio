@@ -2,7 +2,7 @@
 
 Навчальні проєкти студента 1 курсу комп'ютерних наук, Європейський університет.
 
-**Сайт:** https://voit2321.github.io/portfolio/portfolio/
+**Сайт:** https://voit2321.github.io/portfolio/
 
 - [Лендінг «Перша чашка»](portfolio/coffee-landing/): HTML, CSS
 - [Contrast Checker](portfolio/contrast-checker/): Python
